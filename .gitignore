@@ -58,3 +58,7 @@ nunit-*.xml
 
 # JetBrains Rider
 .idea/
+
+# Local SQLite database
+technical-test.db
+technical-test.db-*
